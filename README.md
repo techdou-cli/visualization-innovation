@@ -2,6 +2,19 @@
 
 [English](README.md) | [中文](README.zh-CN.md)
 
+<!-- techdou-show:begin -->
+
+![Visualization Innovation README cover](.github/readme/techdou-show.webp)
+
+Redesign a chart or propose a new view for a specific analysis task, specifying how it encodes data, how views interact, and how to compare it with the original design.
+
+**Try asking**
+
+> This chart does not show which samples both models got wrong, so suggest two redesigns and compare them with the current chart.
+
+<!-- techdou-show:end -->
+
+
 An Agent Skill for **mechanism-level innovation in research visualization**: chart redesign (图表二创), new chart families, interaction and coordinated-view innovation, evidence-based visual stories, and prior-art-aware novelty claims.
 
 The skill designs **useful, testable mechanisms** out of analytical problems — not styling polish. Data semantics and research integrity are hard-constrained: no unverified first-ever/SOTA claims, stored-query vs. simulation vs. real recomputation kept distinct, and bundled literature leads must be reverified against primary sources before citation.

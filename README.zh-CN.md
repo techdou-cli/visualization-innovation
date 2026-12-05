@@ -1,5 +1,18 @@
 # visualization-innovation
 
+<!-- techdou-show:begin -->
+
+![Visualization Innovation — 设计可检验的新视图和联动](.github/readme/techdou-show.webp)
+
+围绕具体分析任务重做图表或设计新视图，说明数据怎么表达、视图怎么联动，以及怎么和原方案比较。
+
+**可以这样问**
+
+> 这张图看不出两种模型在哪些样本上都犯了错，帮我想两种改法，再和现在的画法比一比。
+
+<!-- techdou-show:end -->
+
+
 科研可视化创新设计 skill：图表二创、新视图发明、交互与多图联动创新、证据驱动的视觉叙事，以及面向发表的 novelty 边界评估。
 
 定位是**机制层的创新设计**——从分析问题出发设计有用、可测试的视觉/交互机制，而不是换配色式的样式打磨。数据语义与学术诚信受严格约束：不虚称 first-ever / SOTA，区分 stored-query / simulation / real recompute，文献线索须回溯一手来源后才能引用。
